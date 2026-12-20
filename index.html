@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>灯灭之后</title>
+<link rel="stylesheet" href="study.css">
+<script src="language.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+<span class="stamp"><span aria-hidden="true">▥</span> <span data-k="study">概念图 01</span></span>
+<nav aria-label="Language"><button lang="zh-Hans" type="button" data-lang="zh" aria-pressed="true">中文</button><button lang="ja" type="button" data-lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="en" aria-pressed="false">EN</button></nav>
+</header>
+<h1 data-k="name">灯灭之后</h1>
+<p class="lead" data-k="story">电梯正匀速升向 8 楼，半路灯灭了。你看不见电梯，只剩楼层标记和一个刹车键。</p>
+<figure>
+<div class="captions"><div><small>01</small> <span data-k="lit">匀速上升</span></div><div><small>02</small> <span data-k="dark">突然停电</span></div></div>
+<svg viewBox="0 0 352 226" role="img" aria-labelledby="art">
+<title id="art" data-k="alt">第一格画着上升的电梯和八楼的标记。第二格一片漆黑，只看得到八楼标记和刹车键。</title>
+<defs>
+ <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#26364a"/><stop offset="1" stop-color="#15202f"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffe399"/><stop offset="1" stop-color="#ffa751"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffb453" stop-opacity=".5"/><stop offset="1" stop-color="#ffad41" stop-opacity="0"/></radialGradient>
+ <pattern id="bolts" width="6" height="27" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.4" fill="#70859b"/></pattern>
+ <g id="floor"><path d="M9 51H164" stroke="#9affd0" stroke-width="2" stroke-dasharray="5 3"/><path fill="#9affd0" d="M9 21h43l-9 15 9 16H9z"/><text x="14" y="43" font-family="Arial,sans-serif" font-weight="900" font-size="20" fill="#102930">8F</text></g>
+</defs>
+<rect x="0" width="171" height="226" rx="14" fill="url(#shaft)"/>
+<g stroke="#485970" stroke-width="2"><path d="M26 0V226M145 0V226M34 0V226M137 0V226"/><path d="M0 98h171M0 170h171" stroke-width="5"/></g>
+<path d="M16 0v226M149 0v226" stroke="url(#bolts)" stroke-width="6"/>
+<path d="M76 0v106m19 0V0" stroke="#aeb9c1" stroke-width="2"/>
+<ellipse cx="85.5" cy="154" rx="84" ry="86" fill="url(#glow)"/>
+<g stroke="#111e2d" stroke-width="3">
+<rect x="63" y="96" width="45" height="16" rx="4" fill="#a1704a"/>
+<rect x="39" y="104" width="93" height="83" rx="7" fill="#ffd17a"/>
+<rect x="47" y="119" width="77" height="62" rx="2" fill="url(#glass)"/>
+<path d="M85.5 119V181"/>
+<path d="M54 139l11-11m-11 21l17-17m22 29l18-18" stroke="#fff2bf" stroke-linecap="round" stroke-width="4"/>
+<rect x="35" y="182" width="101" height="8" rx="3" fill="#e99644"/>
+</g>
+<path d="M76 112h19" stroke="#352b29" stroke-linecap="round" stroke-width="5"/>
+<path d="M80 112h11" stroke="#fff5cd" stroke-linecap="round" stroke-width="2"/>
+<path d="M63 201v13m44-13v13m-22-13v7M58 88V68l-7 7m7-7 7 7m49 13V68l-7 7m7-7 7 7" stroke="#ffc675" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#floor"/>
+<g transform="translate(181 0)"><rect width="171" height="226" rx="14" fill="#090e19"/><use href="#floor"/>
+<rect x="36" y="171" width="99" height="37" rx="10" fill="#833f36"/><rect x="36" y="167" width="99" height="36" rx="10" fill="#ff906e"/>
+<text x="85.5" y="191" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="800" fill="#271719" data-k="key">刹车</text></g>
+</svg>
+<figcaption data-k="still">静态示意图，图中的按钮不能按。</figcaption>
+</figure>
+<section>
+<h2 data-k="q">你会怎么判断该在什么时候按？</h2>
+<p data-k="help">用自己的话说一句就好。看不懂，或不想玩，也可以直说。</p>
+</section>
+<footer data-k="reply">请回到邀请你看图的地方回答。这张图不会收集或发送你的答案。</footer>
+</main>
+</body>
+</html>
